@@ -1,0 +1,3 @@
+Type,Name,ID,GrossPay,AutoAllow,ManualAllow,AutoDeduct,ManualDeduct,Insurance,NetPay,SavedOn
+Salaried,manish,10,200000.00,30000.00,10000.00,30000.00,1000.00,999.00,208001.00,2025-11-03
+Salaried,kumar,0969,10000.00,1500.00,200.00,1500.00,100.00,12.00,10088.00,2025-11-03
