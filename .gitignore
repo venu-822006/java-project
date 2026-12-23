@@ -1,0 +1,9 @@
+out/
+*.class
+source/users_secure.csv
+source/registration_log.csv
+source/payroll_*.csv
+source/export_*.csv
+*.zip
+.idea/
+.DS_Store
